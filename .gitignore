@@ -1,0 +1,12 @@
+# Generated: rebuild with `python run.py generate` and `python run.py run`
+data/
+warehouse/
+
+# Local Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Secrets (none needed, but never commit them)
+.env
+.env.*
