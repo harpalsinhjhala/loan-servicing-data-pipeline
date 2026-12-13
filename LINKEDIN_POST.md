@@ -2,7 +2,7 @@
 
 **Attach (in this order):** `docs/architecture.png`, `docs/results.png`
 
-Replace `<REPO-LINK>` once the repo is on GitHub.
+Replace `https://github.com/harpalsinhjhala/loan-servicing-data-pipeline` once the repo is on GitHub.
 
 ---
 
@@ -33,7 +33,7 @@ The README maps each piece to Azure (ADLS, ADF, Databricks Delta MERGE). The des
 This comes from my day job. I've spent years on BFSI data (mortgage servicing analytics, insurance reporting for a
 MENA insurer, brokerage), and the hardest part was never the dashboard. It was trusting the numbers underneath it.
 
-💻 Code: <REPO-LINK>
+💻 Code: https://github.com/harpalsinhjhala/loan-servicing-data-pipeline
 
 Synthetic data from a seeded simulator. No real lender's data is used.
 
