@@ -2,8 +2,6 @@
 
 **Attach (in this order):** `docs/architecture.png`, `docs/results.png`
 
-Replace `https://github.com/harpalsinhjhala/loan-servicing-data-pipeline` once the repo is on GitHub.
-
 ---
 
 Dashboards are only as good as the pipeline underneath them. So I built the pipeline. 🏦
